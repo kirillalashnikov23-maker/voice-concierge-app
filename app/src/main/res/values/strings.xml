@@ -1,0 +1,184 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Voice Concierge</string>
+
+    <string name="nav_assistant">Ассистент</string>
+    <string name="nav_history">История</string>
+    <string name="nav_settings">Настройки</string>
+
+    <string name="assistant_idle_prompt">Нажмите на кнопку для вызова консьержа или скажите &quot;Бро&quot;.</string>
+    <string name="assistant_listening">Слушаю команду...</string>
+    <string name="assistant_title">Voice Concierge</string>
+    <string name="assistant_subtitle">MVP-сборка с голосовым управлением, поиском контактов и базовыми системными действиями.</string>
+    <string name="assistant_status">Статус</string>
+    <string name="assistant_mic_cd">Микрофон</string>
+    <string name="assistant_mic_hint">Нажмите, чтобы сказать команду</string>
+    <string name="assistant_recognized_command">Распознанная команда</string>
+    <string name="assistant_no_data">Пока нет данных</string>
+    <string name="assistant_reply">Ответ ассистента</string>
+    <string name="assistant_confirm">Подтвердить</string>
+    <string name="assistant_cancel">Отмена</string>
+    <string name="assistant_found_contacts">Найденные контакты</string>
+    <string name="assistant_choose">Выбрать</string>
+    <string name="assistant_sms_text">Текст SMS</string>
+    <string name="assistant_quick_commands">Быстрые команды</string>
+
+    <string name="history_title">История команд</string>
+    <string name="history_intent">Intent: %1$s</string>
+    <string name="history_status">Статус: %1$s</string>
+    <string name="history_time">Время: %1$s</string>
+
+    <string name="settings_title">Настройки</string>
+    <string name="settings_language">Язык распознавания</string>
+    <string name="settings_voice">Голос TTS</string>
+    <string name="settings_offline_title">Офлайн-режим</string>
+    <string name="settings_offline_description">Готовим локальную обработку команд без интернета.</string>
+
+    <string name="quick_action_call">Позвонить</string>
+    <string name="quick_action_call_utterance">Позвони Александру</string>
+    <string name="quick_action_sms">SMS</string>
+    <string name="quick_action_sms_utterance">Отправь SMS Маше: буду через 10 минут</string>
+    <string name="quick_action_route">Маршрут</string>
+    <string name="quick_action_route_utterance">Построй маршрут до университета</string>
+    <string name="quick_action_open_app">Открыть app</string>
+    <string name="quick_action_open_app_utterance">Открой Telegram</string>
+
+    <string name="reply_command_processed">Команда обработана: %1$s</string>
+
+    <string name="action_not_supported">Команда распознана, но прямое системное действие для нее пока не подключено.</string>
+    <string name="action_open_dial_number">Открываю набор номера %1$s</string>
+    <string name="action_open_dial">Открываю экран звонка.</string>
+    <string name="action_open_sms_number">Открываю SMS для %1$s</string>
+    <string name="action_sms_number_missing">Не удалось подготовить SMS: не хватает номера получателя.</string>
+    <string name="action_open_app">Открываю приложение %1$s</string>
+    <string name="action_app_not_found">Не удалось найти приложение по запросу: %1$s</string>
+    <string name="action_destination_not_set">не задан пункт назначения</string>
+    <string name="action_open_navigation">Открываю навигацию до: %1$s</string>
+    <string name="action_open_maps">Открываю карты.</string>
+
+    <string name="voice_recognition_unavailable">Сервис распознавания речи недоступен на этом устройстве.</string>
+    <string name="voice_record_permission_needed">Для распознавания речи нужен доступ к микрофону.</string>
+    <string name="voice_tts_unavailable">TextToSpeech недоступен на этом устройстве.</string>
+    <string name="voice_error_not_recognized">Не удалось распознать речь. Попробуйте еще раз.</string>
+    <string name="voice_error_audio">Ошибка записи аудио во время распознавания речи.</string>
+    <string name="voice_error_client">Клиент распознавания речи был остановлен.</string>
+    <string name="voice_error_permission">У приложения нет доступа к микрофону.</string>
+    <string name="voice_error_network">Во время распознавания речи возникла проблема с сетью.</string>
+    <string name="voice_error_no_match">Речь не была распознана. Попробуйте сказать команду четче.</string>
+    <string name="voice_error_busy">Сервис распознавания уже занят.</string>
+    <string name="voice_error_server">Сервис распознавания временно недоступен.</string>
+    <string name="voice_error_timeout">Речь не была услышана. Попробуйте еще раз.</string>
+    <string name="voice_error_unknown">Произошла неизвестная ошибка распознавания речи.</string>
+    <string name="voice_error_too_many_requests">Слишком много запросов на распознавание речи. Подождите и попробуйте снова.</string>
+    <string name="voice_error_server_disconnected">Сервис распознавания был отключен. Попробуйте снова.</string>
+    <string name="voice_error_language_not_supported">Выбранный язык распознавания речи не поддерживается на устройстве.</string>
+    <string name="voice_error_language_unavailable">Языковой пакет для распознавания речи недоступен на устройстве.</string>
+
+    <string name="contact_permission_needed_continue">Для продолжения нужен доступ к контактам.</string>
+    <string name="contact_not_found">Не нашел контакт по запросу: %1$s</string>
+    <string name="contact_choose_variant">Найдено несколько контактов. Выберите нужный.</string>
+    <string name="contact_permission_denied_flow">Без доступа к контактам этот сценарий нельзя продолжить.</string>
+    <string name="contact_permission_denied_error">Доступ к контактам не был предоставлен.</string>
+    <string name="contact_flow_cancelled">Сценарий работы с контактом был отменен.</string>
+    <string name="contact_found_call">Нашел контакт %1$s.</string>
+    <string name="contact_found_sms">Нашел контакт %1$s для SMS.</string>
+    <string name="contact_confirm_call">Позвонить %1$s (%2$s)?</string>
+    <string name="contact_confirm_sms_open">Открыть SMS для %1$s (%2$s)?</string>
+    <string name="contact_confirm_sms_send">Отправить SMS %1$s: &quot;%2$s&quot;?</string>
+    <string name="contact_open_call">Открываю звонок для %1$s.</string>
+    <string name="contact_open_sms">Открываю SMS для %1$s.</string>
+    <string name="contact_permission_for_lookup">Для работы с контактами нужен доступ к контактам.</string>
+
+    <string name="production_confirmation_placeholder">В продакшн-сборке здесь будет более богатый confirmation flow.</string>
+
+    <string name="seed_history_command">Маршрут до университета</string>
+    <string name="seed_history_time">Сегодня, 09:30</string>
+
+    <string name="mic_check_running">Проверяю работу микрофона...</string>
+    <string name="mic_check_success">Микрофон работает в приложении.</string>
+    <string name="mic_check_no_audio">Микрофон запустился, но аудиоданные не поступают.</string>
+    <string name="mic_check_failed">Не удалось запустить запись с микрофона в приложении.</string>
+
+    <string name="bro_mode_title">Режим Бро</string>
+    <string name="bro_mode_description">Запускает foreground service и держит приложение готовым к ключевому слову &quot;бро&quot;.</string>
+    <string name="bro_mode_start">Включить режим Бро</string>
+    <string name="bro_mode_stop">Выключить режим Бро</string>
+    <string name="bro_mode_enabled_status">Режим Бро включен. Фоновый сервис запускается.</string>
+    <string name="bro_mode_disabled_status">Режим Бро выключен.</string>
+    <string name="bro_service_channel_name">Режим Бро</string>
+    <string name="bro_service_channel_description">Фоновый сервис голосового консьержа.</string>
+    <string name="bro_service_notification_title">Voice Concierge активен</string>
+    <string name="bro_service_notification_text">Фоновый режим включен. Жду ключевое слово &quot;бро&quot;.</string>
+    <string name="bro_service_stop">Стоп</string>
+    <string name="bro_service_listening">Слушаю фразы с ключевым словом &quot;бро&quot;.</string>
+    <string name="bro_service_processing">Обрабатываю команду: %1$s</string>
+    <string name="bro_service_restart">Перезапускаю фоновое распознавание.</string>
+    <string name="bro_service_command_missing">Ключевое слово услышано, но команда после него не распознана.</string>
+    <string name="bro_service_recognition_unavailable">Фоновое распознавание речи недоступно на этом устройстве.</string>
+    <string name="bro_service_access_key_missing">PICOVOICE_ACCESS_KEY отсутствует в gradle.properties.</string>
+    <string name="bro_service_keyword_missing">В assets не найден keyword-файл %1$s.</string>
+    <string name="bro_service_hotword_listening">Фоновый режим активен. Жду слово &quot;бро&quot;.</string>
+    <string name="bro_service_wake_detected">Ключевое слово распознано. Открываю ввод команды.</string>
+    <string name="bro_service_model_loading">Загружаю offline-модель Vosk для режима Бро.</string>
+    <string name="bro_service_model_missing">В assets/%1$s не найдена модель Vosk.</string>
+    <string name="bro_service_model_error">Не удалось загрузить модель Vosk: %1$s</string>
+    <string name="bro_service_start_failed">Не удалось запустить offline-распознавание Vosk: %1$s</string>
+    <string name="bro_service_wake_prompt_title">Бро услышано</string>
+    <string name="bro_service_wake_prompt_text">Нажмите, чтобы сказать команду</string>
+    <string name="bro_service_waiting_command">Слово &quot;бро&quot; услышано. Скажите следующую команду.</string>
+
+    <string name="action_battery_level">Уровень заряда: %1$d%%.</string>
+    <string name="action_battery_unavailable">Не удалось определить уровень заряда.</string>
+    <string name="action_flashlight_on">Включаю фонарик.</string>
+    <string name="action_flashlight_off">Выключаю фонарик.</string>
+    <string name="action_flashlight_unavailable">На этом устройстве нет фонарика.</string>
+    <string name="action_volume_up">Делаю громче.</string>
+    <string name="action_volume_down">Делаю тише.</string>
+    <string name="action_volume_mute">Выключаю звук.</string>
+    <string name="action_volume_max">Ставлю громкость на максимум.</string>
+    <string name="action_open_wifi_panel">Открываю панель Wi-Fi.</string>
+    <string name="action_open_bluetooth_panel">Открываю настройки Bluetooth.</string>
+    <string name="action_media_play">Запускаю воспроизведение.</string>
+    <string name="action_media_pause">Ставлю на паузу.</string>
+    <string name="action_media_next">Переключаю на следующий трек.</string>
+    <string name="action_media_previous">Возвращаюсь к предыдущему треку.</string>
+    <string name="action_media_toggle">Переключаю воспроизведение.</string>
+    <string name="action_notification_access_needed">Для чтения уведомлений нужен доступ. Открываю настройки доступа.</string>
+    <string name="action_notifications_empty">Новых уведомлений не найдено.</string>
+    <string name="action_notification_reply_missing_text">Текст для ответа не распознан. Скажите, что нужно отправить.</string>
+    <string name="action_notification_reply_sent">Ответ отправлен через %1$s.</string>
+    <string name="action_notification_reply_failed">Не удалось ответить на последнее уведомление.</string>
+    <string name="action_wifi_enabled">Wi-Fi сейчас включен.</string>
+    <string name="action_wifi_disabled">Wi-Fi сейчас выключен.</string>
+    <string name="action_wifi_unavailable">Не удалось определить статус Wi-Fi.</string>
+    <string name="action_bluetooth_enabled">Bluetooth сейчас включен.</string>
+    <string name="action_bluetooth_disabled">Bluetooth сейчас выключен.</string>
+    <string name="action_bluetooth_unavailable">Не удалось определить статус Bluetooth.</string>
+    <string name="action_network_wifi">Интернет подключен через Wi-Fi.</string>
+    <string name="action_network_mobile">Интернет подключен через мобильную сеть.</string>
+    <string name="action_network_ethernet">Интернет подключен через Ethernet.</string>
+    <string name="action_network_connected">Интернет подключен.</string>
+    <string name="action_network_disconnected">Сейчас нет активного подключения к интернету.</string>
+    <string name="action_call_no_incoming">Сейчас нет входящего звонка.</string>
+    <string name="action_call_answered">Отвечаю на входящий звонок.</string>
+    <string name="action_call_answer_failed">Не удалось ответить на звонок. Система могла ограничить это действие.</string>
+    <string name="action_call_no_active">Сейчас нет активного звонка.</string>
+    <string name="action_call_ended">Завершаю текущий звонок.</string>
+    <string name="action_call_end_failed">Не удалось завершить звонок. На этом устройстве может требоваться приложение телефона по умолчанию.</string>
+    <string name="action_speakerphone_on">Включаю громкую связь.</string>
+    <string name="action_speakerphone_off">Выключаю громкую связь.</string>
+    <string name="action_speakerphone_failed">Не удалось изменить режим громкой связи.</string>
+    <string name="action_decline_sms_number_missing">Звонок завершен, но номер входящего вызова недоступен для SMS.</string>
+    <string name="action_decline_sms_open">Отклоняю звонок и открываю SMS для %1$s.</string>
+
+    <string name="onboarding_title">Добро пожаловать в Voice Concierge</string>
+    <string name="onboarding_description">Это приложение помогает управлять телефоном голосом и текстом. Доступные функции:
+
+- звонки и SMS по контактам
+- открытие приложений и навигация
+- музыка, громкость и фонарик
+- заряд батареи, Wi-Fi, Bluetooth и состояние сети
+- чтение уведомлений и быстрый ответ
+- фоновый режим с ключевым словом &quot;бро&quot;</string>
+    <string name="onboarding_confirm">Понятно</string>
+</resources>

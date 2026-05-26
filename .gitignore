@@ -1,0 +1,38 @@
+# Gradle
+.gradle/
+build/
+**/build/
+
+# Android Studio / IntelliJ IDEA
+.idea/
+*.iml
+
+# Local machine configuration
+local.properties
+
+# Kotlin
+.kotlin/
+
+# Generated artifacts
+outputs/
+captures/
+
+# Android packaging
+*.apk
+*.ap_
+*.aab
+*.dex
+
+# Keystores and signing files
+*.jks
+*.keystore
+*.p12
+*.pem
+*.key
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
